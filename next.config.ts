@@ -1,7 +1,12 @@
-import type { NextConfig } from "next";
-
-const nextConfig: NextConfig = {
-  /* config options here */
+/** @type {import('next').NextConfig} */
+const nextConfig = {
+  images: {
+    domains: [
+      "images.unsplash.com",
+      "plus.unsplash.com", // if you use plus.unsplash.com too
+      "assets.aceternity.com", // for your MacBook image
+    ],
+  },
 };
 
-export default nextConfig;
+module.exports = nextConfig;
